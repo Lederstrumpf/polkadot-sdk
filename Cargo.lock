@@ -2782,17 +2782,6 @@ dependencies = [
 
 [[package]]
 name = "blake2b_simd"
-version = "1.0.2"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "23285ad32269793932e830392f2fe2f83e26488fd3ec778883a93c8323735780"
-dependencies = [
- "arrayref",
- "arrayvec 0.7.6",
- "constant_time_eq 0.3.0",
-]
-
-[[package]]
-name = "blake2b_simd"
 version = "1.0.4"
 source = "git+https://github.com/Lederstrumpf/blake2_simd?branch=force-portable#46641208471c5861ca72cd0b55bfdbcbe51bc6b3"
 dependencies = [
@@ -25969,7 +25958,7 @@ dependencies = [
 name = "sp-crypto-hashing"
 version = "0.1.0"
 dependencies = [
- "blake2b_simd 1.0.4",
+ "blake2b_simd",
  "byteorder",
  "criterion",
  "digest 0.10.7",
@@ -25985,7 +25974,7 @@ version = "0.1.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "bc9927a7f81334ed5b8a98a4a978c81324d12bd9713ec76b5c68fd410174c5eb"
 dependencies = [
- "blake2b_simd 1.0.3",
+ "blake2b_simd",
  "byteorder",
  "digest 0.10.7",
  "sha2 0.10.9",
